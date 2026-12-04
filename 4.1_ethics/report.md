@@ -3,18 +3,19 @@
 > Fill in every section. Be precise, cite where relevant, and keep it concise.
 
 ## 0) Group & Roles
-- Group members: `Name A`, `Name B`, `Name C`
+- Group members: `Aashik`, `Sahil`, `Umesh`
 - Roles (first half → second half):  
-  - Research Lead: `Name` → `Name`  
-  - Discussion Lead: `Name` → `Name`  
-  - Scribe & Synthesiser: `Name` → `Name`
+  - Research Lead: `Aashik` → `Sahil`  
+  - Discussion Lead: `Sahil` → `Umesh`  
+  - Scribe & Synthesiser: `Umesh` → `Aashik`
 
 ## 1) Case Summary (≤150 words)
-- **Case title:** `CASE-X`
-- **One-sentence summary:**  
+- **Case title:** `CASE-3`
+- **One-sentence summary:**
+- Smart Home Device incident and Data access
 - **Key context & facts (bullet points):**
-  - 
-  - 
+  -  Homosphere produces voice-activated smart-home devices.
+  - The police believe the recordings may contain useful evidence.
 
 ## 2) Stakeholders
 List primary and secondary stakeholders and their interests.
